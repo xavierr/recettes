@@ -1,4 +1,10 @@
 #+OPTIONS: toc:nil num:nil
+* Sojastekt Aubergin med Granateple
+  - Aubergin (1), yoghurt (2ss), spisskummen (1ts), granateple (1/2), pistasjnøtter (1ss), olivenolje
+  - marinade : sojasaus (3ss), hvitløksfedd (1), olje (1ss)
+  - del Aubergin i skiver og så staver. La dem trekke i marinaden i minst 5 minutter. Stekk auberginer til
+    sprø. Ha dem i et fat, ha over creme fraiche og dryss over granateeplekjerner og grovhakkede
+    pistasjnøtter.
 * Couscous
 * Fiskegrateng
   - matprat [[https://www.matprat.no/oppskrifter/familien/fiskegrateng/][lenke]]
