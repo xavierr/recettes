@@ -1,4 +1,7 @@
 #+OPTIONS: toc:nil num:nil
+* Rosoli
+  - rødbetter (3-4), gulrøtter (2-3), syrlig eple (1), sylteagurker (2-3), rødløk (1 liten)
+  - rosadressing
 * Sojastekt Aubergin med Granateple
   - Aubergin (1), yoghurt (2ss), spisskummen (1ts), granateple (1/2), pistasjnøtter (1ss), olivenolje
   - marinade : sojasaus (3ss), hvitløksfedd (1), olje (1ss)
